@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://linesc.github.io/principle-designer",
   "did": "did:web:linesc.github.io:principle-designer",
-  "updatedAt": "2026-12-04T14:02:31.340Z",
+  "updatedAt": "2026-12-04T14:39:06.627Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -22,7 +22,7 @@
       "sha256": "80562f04b8b67f0d98a5d9b80c98a731b2d4c64eed132e9d5d72080b1fccee93"
     },
     "profile": {
-      "sha256": "f0e4b0239a28877db877c8879ff8b925e6d54c82e36081199df86dd9d945a242"
+      "sha256": "97b48a78dc7cc20aa3e3f118bdeb63b1cc5e12a116120e942073c4424d061fe8"
     },
     "albums": {
       "sha256": "e67ed759856ca9b0869f2292007718a3ce5af49be1e0720461510de3b44b52f1"
@@ -36,8 +36,8 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:02:31.340Z",
+    "created": "2026-12-04T14:39:06.627Z",
     "verificationMethod": "did:web:linesc.github.io:principle-designer#key-1",
-    "signatureValue": "JT7OawNpk0f1-ULEcgYputu6VN_Y3lOHHohO3eVZuejLfx6DlNZd0mKnQkgD-gcUF1AOT_D2Jd4i6eWxy2UkAg"
+    "signatureValue": "5wU-c02KpSYZjB4gWfj016j7721bqw0XfXHDdkh3QsEYRC2Cn_gq63E_eBHVdswoPqUBmu1Ad-cNefWylsktCg"
   }
 }
