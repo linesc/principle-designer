@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://linesc.github.io/principle-designer",
+  "did": "did:web:linesc.github.io:principle-designer",
+  "updatedAt": "2026-12-04T14:02:31.340Z",
+  "endpoints": {
+    "did": "/.well-known/did.json",
+    "profile": "/api/profile.json",
+    "albums": "/api/albums.json",
+    "items": "/api/items.json",
+    "connections": "/api/connections.json"
+  },
+  "stats": {
+    "albumCount": 0,
+    "photoCount": 0,
+    "itemCount": 0,
+    "friendCount": 0,
+    "webringCount": 0
+  },
+  "documents": {
+    "did": {
+      "sha256": "80562f04b8b67f0d98a5d9b80c98a731b2d4c64eed132e9d5d72080b1fccee93"
+    },
+    "profile": {
+      "sha256": "f0e4b0239a28877db877c8879ff8b925e6d54c82e36081199df86dd9d945a242"
+    },
+    "albums": {
+      "sha256": "e67ed759856ca9b0869f2292007718a3ce5af49be1e0720461510de3b44b52f1"
+    },
+    "items": {
+      "sha256": "fd18f3368b0be11398c0ff83aa40fed653be4a62eb8bd3a755be22ebf45367cb"
+    },
+    "connections": {
+      "sha256": "73d19e6022b44d133a80d8fda951440404e916c6c44b44c0060c3397e688d329"
+    }
+  },
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T14:02:31.340Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-designer#key-1",
+    "signatureValue": "JT7OawNpk0f1-ULEcgYputu6VN_Y3lOHHohO3eVZuejLfx6DlNZd0mKnQkgD-gcUF1AOT_D2Jd4i6eWxy2UkAg"
+  }
+}

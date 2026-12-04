@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "did": "did:web:linesc.github.io:principle-designer",
+  "siteUrl": "https://linesc.github.io/principle-designer",
+  "handle": "linesc.github.io",
+  "displayName": "Principle Designer",
+  "tagline": "",
+  "bio": "",
+  "location": "",
+  "avatarUrl": "",
+  "bannerUrl": "",
+  "interests": [],
+  "customLinks": [
+    {
+      "label": "My Webring Feed",
+      "url": "./api/manifest.json"
+    },
+    {
+      "label": "DID Identity",
+      "url": "./.well-known/did.json"
+    }
+  ],
+  "theme": "cyber-terminal",
+  "atprotoHandle": "",
+  "updatedAt": "2026-12-04T14:02:31.340Z",
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T14:02:31.340Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-designer#key-1",
+    "signatureValue": "0xPf-9Pc_MR7EpBvLcgzwq-sy2ieTXw9pBI8HawBqlN72KvH4FS6LNntQRLfNNBuFQoXRdHD3s5zKORelBdkDg"
+  }
+}
