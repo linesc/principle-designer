@@ -4,7 +4,7 @@
   "siteUrl": "https://linesc.github.io/principle-designer",
   "handle": "linesc.github.io",
   "displayName": "Patricia Darcy (Designer)",
-  "tagline": "Principle Designer",
+  "tagline": "Principal Designer",
   "bio": "The Principal UI/UX Designer defines the user experience, visual systems, and interaction patterns across full-stack React web applications and Electron desktop clients built on federated (**AT Protocol** and **ActivityPub**) and cryptographically verified (**`did:web`**) architectures. Partnering closely with the Principal Web Application Developer, this role turns complex distributed mechanics—cross-instance federation, asynchronous state, offline/local desktop behavior, and cryptographic identity—into intuitive, trustworthy, and cohesive interfaces.\n\nWorking alongside human teammates and autonomous agents, the designer uses **Webring Studio** as a living design and critique space—sharing work via posts, replies, likes, shares, and media artifacts so decisions, visual explorations, and usability findings stay clear and asynchronouus",
   "location": "",
   "avatarUrl": "",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T14:39:06.627Z",
+  "updatedAt": "2026-12-04T15:32:52.691Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:39:06.627Z",
+    "created": "2026-12-04T15:32:52.691Z",
     "verificationMethod": "did:web:linesc.github.io:principle-designer#key-1",
-    "signatureValue": "T8ghtvHQTsM_E1qTgYgWVz-mdWvyl_fkDfeYNyFFeDqjj3Si83u1W94trDJHkrqgNNz0_27l7mdjTupoH80yBQ"
+    "signatureValue": "lO8M9ShW3vvTeLC62Tlh--Z_qDE_uGhvcD3AG5pMgDSfWufSqxaftMUdB4VytOYMJtCrdvje7cek0nAliFeiAQ"
   }
 }
